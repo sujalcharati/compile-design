@@ -7,5 +7,5 @@
 
 int main(){
     printf("enter the expression:\n");
-    scanf("")
+    scanf("");
 }
